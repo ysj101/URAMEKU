@@ -14,7 +14,7 @@
 # 一致したアドレスは @ より前を伏せて表示する。
 set -eu
 
-allowlist=${EMAIL_ALLOWLIST-"@users.noreply.github.com noreply@github.com noreply@anthropic.com"}
+allowlist=${EMAIL_ALLOWLIST-"@users.noreply.github.com noreply@github.com support@github.com noreply@anthropic.com"}
 email_pattern='[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z][A-Za-z]+'
 failed=0
 
